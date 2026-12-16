@@ -1,0 +1,10 @@
+.golf-guide { max-width: 56rem; margin: 0 auto; padding: clamp(7rem,12vw,12rem) clamp(1.35rem,5vw,5rem) 5rem; color: #141414; font-size: clamp(1.06rem,1.5vw,1.3rem); line-height: 1.55; overflow-wrap: anywhere; }
+.golf-guide h1, .golf-guide h2 { letter-spacing: -.045em; line-height: 1.03; font-weight: 700; }
+.golf-guide h1 { font-size: clamp(3.1rem,7vw,6.4rem); margin: .3em 0; font-style: italic; color: #00644f; }
+.golf-guide h2 { font-size: clamp(1.7rem,3.5vw,2.6rem); }
+.golf-guide section { margin-top: 2.2rem; padding-top: 1.9rem; border-top: 1px solid #14141447; }
+.golf-guide p, .golf-guide ol { margin: 1rem 0; }
+.golf-guide ol { padding-left: 1.4em; list-style: decimal; }
+.golf-guide li { list-style: decimal; margin: .65em 0; }
+.golf-guide li::marker, .golf-guide a { font-weight: 700; color: #005947; }
+.golf-guide a { text-decoration: underline; text-underline-offset: .15em; }
