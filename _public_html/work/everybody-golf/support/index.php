@@ -15,7 +15,7 @@ require __DIR__ . '/../../../includes/project-header.php';
     <section>
         <h2>Join a game</h2>
         <ol>
-            <li>Connect both devices to the same local network. Open the game and scan the QR code with your iPhone camera to find the companion on the App Store.</li>
+            <li>Connect both devices to the same local network. Once the companion is available on the App Store, scan the QR code on the game’s title screen with your iPhone camera to download it. The link may be unavailable during testing.</li>
             <li>Choose the driving range or Crescent Reach on the big screen. Leave the room open so you can see its four-character code.</li>
             <li>Open the companion on your iPhone. Enter the code and a player name, tap Join and allow Local Network access.</li>
             <li>Once everyone is ready, the first player to join can start the game. Up to six players can take turns.</li>

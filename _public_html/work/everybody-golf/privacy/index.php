@@ -15,12 +15,12 @@ require __DIR__ . '/../../../includes/project-header.php';
     </header>
     <section>
         <h2>Playing in a room</h2>
-        <p>The companion uses Local Network access to find the game. It sends your chosen name, a device session identifier, room details, controls and motion readings directly to the game device. The game uses phone orientation, rotation and acceleration to calibrate your grip and calculate shots. Other players can see your name, turn and results.</p>
-        <p>The room advertises its code and local connection details to nearby devices. Play on a trusted network and share the code only with your group. Leave the room to stop sending gameplay input.</p>
+        <p>The companion uses Local Network access to find the game. It sends your chosen name, a controller identifier, room details, controls and motion readings directly to the game device. The identifier helps the game recognize returning players. Earlier test builds used Apple’s identifier for the vendor and sent the phone name during motion pairing. The updated controller uses a random identifier stored in the app and a generic phone label. The game uses phone orientation, rotation and acceleration to calibrate your grip and calculate shots. Other players can see your name, turn and results.</p>
+        <p>The room advertises its code and local connection details to nearby devices. Game traffic is sent over the local network without app-level encryption. Use a trusted network, choose a nickname and share the code only with your group. Leave the room to stop sending gameplay input.</p>
     </section>
     <section>
         <h2>On your device</h2>
-        <p>The companion keeps preferences and recent room information, including a reconnection token, on your iPhone so you can rejoin after an interruption. Deleting the app removes its local data. You can revoke Local Network access in device settings, which will prevent pairing.</p>
+        <p>The companion keeps preferences and recent room information, including a reconnection token, on your iPhone so you can rejoin after an interruption. Leaving the room clears the saved rejoin details for that room. Delete the app to remove its local preferences and controller identifier. You can revoke Local Network access in device settings, which will prevent pairing.</p>
     </section>
     <section>
         <h2>Diagnostics and support</h2>
