@@ -1,6 +1,6 @@
 <?php
-$pageTitle = 'Everybody Golf support';
-$pageDescription = 'Set up your iPhone as a controller, join a local room and get help with Everybody Golf.';
+$pageTitle = 'Get Swinging! support';
+$pageDescription = 'Set up your iPhone as a controller, join a local room and get help with Get Swinging!';
 $theme = ['canvas'=>'#f0e7d3', 'ink'=>'#141414', 'accent'=>'#007d67', 'rail'=>'#23883c', 'footer_background'=>'#f0e7d3', 'footer_text'=>'#141414', 'footer_word'=>'#007d67'];
 $skipPageLoader = true;
 $pageStyles = ['/work/everybody-golf/support/guide.css?v=1'];
@@ -8,15 +8,15 @@ require __DIR__ . '/../../../includes/project-header.php';
 ?>
 <article class="golf-guide">
     <header>
-        <a href="/work/everybody-golf/" class="jb-fold-underline">Everybody Golf</a>
+        <span>Get Swinging!</span>
         <h1 id="project-title">Game support</h1>
-        <p>You need two devices. Run Everybody Golf on a Mac or Apple TV and use an iPhone with iOS 17 or later as your club. Each player needs the free iPhone companion app.</p>
+        <p>You need two devices. Run Get Swinging! on a Mac or Apple TV and use an iPhone with iOS 17 or later as your club. Each player needs the free Get Swinging! Companion app for iPhone.</p>
     </header>
     <section>
         <h2>Join a game</h2>
         <ol>
             <li>Connect both devices to the same local network. Once the companion is available on the App Store, scan the QR code on the game’s title screen with your iPhone camera to download it. The link may be unavailable during testing.</li>
-            <li>Choose the driving range or Crescent Reach on the big screen. Leave the room open so you can see its four-character code.</li>
+            <li>Choose Driving range or Play a hole on the big screen. Leave the room open so you can see its four-character code.</li>
             <li>Open the companion on your iPhone. Enter the code and a player name, tap Join and allow Local Network access.</li>
             <li>Once everyone is ready, the first player to join can start the game. Up to six players can take turns.</li>
         </ol>
@@ -33,7 +33,7 @@ require __DIR__ . '/../../../includes/project-header.php';
     <section>
         <h2>Contact Jake Barton</h2>
         <p>Include the device models, software versions and what happened. Leave out room codes and personal information.</p>
-        <a class="jb-fold-underline" href="mailto:<?= jb_escape($content['email']) ?>?subject=Everybody%20Golf%20support"><?= jb_escape($content['email']) ?></a>
+        <a class="jb-fold-underline" href="mailto:<?= jb_escape($content['email']) ?>?subject=Get%20Swinging%21%20support"><?= jb_escape($content['email']) ?></a>
         <p><a class="jb-fold-underline" href="../privacy/">Privacy policy</a></p>
     </section>
 </article>

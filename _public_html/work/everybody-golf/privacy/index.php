@@ -1,6 +1,6 @@
 <?php
-$pageTitle = 'Everybody Golf privacy policy';
-$pageDescription = 'How Everybody Golf and its iPhone companion use motion, local network and app data.';
+$pageTitle = 'Get Swinging! privacy policy';
+$pageDescription = 'How Get Swinging! and its iPhone companion use motion, local network and app data.';
 $theme = ['canvas'=>'#f0e7d3', 'ink'=>'#141414', 'accent'=>'#007d67', 'rail'=>'#23883c', 'footer_background'=>'#f0e7d3', 'footer_text'=>'#141414', 'footer_word'=>'#007d67'];
 $skipPageLoader = true;
 $pageStyles = ['/work/everybody-golf/support/guide.css?v=1'];
@@ -8,10 +8,10 @@ require __DIR__ . '/../../../includes/project-header.php';
 ?>
 <article class="golf-guide">
     <header>
-        <a class="jb-fold-underline" href="../support/">Everybody Golf support</a>
+        <a class="jb-fold-underline" href="../support/">Get Swinging! support</a>
         <h1 id="project-title">Privacy policy</h1>
         <p>December 16, 2026</p>
-        <p>This policy covers Jake Barton’s Everybody Golf game on Mac and Apple TV and its iPhone companion. You can play without creating an account.</p>
+        <p>This policy covers Jake Barton’s Get Swinging! game on Mac and Apple TV and Get Swinging! Companion for iPhone. You can play without creating an account.</p>
     </header>
     <section>
         <h2>Playing in a room</h2>
@@ -29,7 +29,7 @@ require __DIR__ . '/../../../includes/project-header.php';
     </section>
     <section>
         <h2>Privacy questions</h2>
-        <p>Contact Jake Barton at <a class="jb-fold-underline" href="mailto:<?= jb_escape($content['email']) ?>?subject=Everybody%20Golf%20privacy"><?= jb_escape($content['email']) ?></a>.</p>
+        <p>Contact Jake Barton at <a class="jb-fold-underline" href="mailto:<?= jb_escape($content['email']) ?>?subject=Get%20Swinging%21%20privacy"><?= jb_escape($content['email']) ?></a>.</p>
     </section>
 </article>
 <?php require __DIR__ . '/../../../includes/project-footer.php'; ?>
