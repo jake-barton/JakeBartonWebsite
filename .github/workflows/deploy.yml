@@ -60,6 +60,7 @@ jobs:
             rm -rf ./work/minnies-golf ./work/wrappt ./work/river ./work/barton-enterprises ./work/campusconnect ./work/psengine ./work/macbook-golf-simulator ./work/october-assistant ./work/artist-campaigns ./work/banking-concurrency-lab ./work/campaign-design;
             rm -rf ./assets/work/minnies-golf;
             rm -f ./assets/organizations/minnies.svg ./assets/source/minnies-score.txt;
+            rm -f ./assets/source/golf-flight.txt ./assets/source/golf-phone.txt ./assets/source/golf-spin.txt ./assets/source/golf-rolling.txt
             rm -rf ./studio;
             rm -rf ./includes/cms-components;
             rm -f ./includes/cms.php ./includes/work-detail-page.php ./includes/project-blueprint.json ./includes/work-easter-eggs.php;

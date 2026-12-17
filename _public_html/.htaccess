@@ -16,6 +16,8 @@ RewriteRule ^(?:studio|review)(?:/|$) - [R=404,L,NC]
 RewriteRule ^includes/(?:cms\.php$|cms-components(?:/|$)|work-detail-page\.php$|project-blueprint\.json$) - [R=404,L,NC]
 RewriteRule ^assets/(?:css/studio\.css|js/studio(?:-preview-bridge)?\.js)$ - [R=404,L,NC]
 
+RewriteRule ^assets/source/golf-(?:flight|phone|spin|rolling)\.txt(?:/|$) - [R=404,L,NC]
+
 # Withdrawn projects stay private even if a stale server copy exists.
 RewriteRule ^work/(?:minnies-golf|wrappt|river|barton-enterprises|campusconnect|psengine|macbook-golf-simulator|october-assistant|artist-campaigns|banking-concurrency-lab|campaign-design)(?:/|$) - [R=404,L,NC]
 RewriteRule ^assets/(?:work/minnies-golf(?:/|$)|organizations/minnies\.svg$|source/minnies-score\.txt$) - [R=404,L,NC]

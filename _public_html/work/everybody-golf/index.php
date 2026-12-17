@@ -52,17 +52,11 @@ require __DIR__ . '/../../includes/project-header.php';
             </div>
         </div>
     </section>
-<nav class="jb-case-nav" aria-label="Project chapters">
-    <a href="#control">Phone control</a>
-    <a href="#flight">Ball flight</a>
-    <a href="#rolling">Rolling</a>
-    <a href="#input">Swing input</a>
-</nav>
 <section class="jb-case-chapter" id="control" aria-labelledby="control-title">
     <div class="jb-case-copy">
         <h2 id="control-title">Phone-controlled golf</h2>
         <p>I wanted to feel in control of the ball. I created both the Mac game and the iPhone controller, so the swing on the phone and the shot on screen had to work together.</p>
-        <p>Early shots did not behave like golf balls. They did not fly naturally, and the ball could keep rolling for far too long.</p>
+        <p>I tuned the ball’s flight and roll by replaying shots on the driving range and watching where each one landed and stopped.</p>
     </div>
     <div class="jb-case-visual">
         <section class="jb-media-pair is-gameplay-phone" aria-label="Project media" data-synced-videos>
@@ -77,40 +71,5 @@ require __DIR__ . '/../../includes/project-header.php';
         </section>
     </div>
 </section>
-
-<section class="jb-case-chapter" id="flight" aria-labelledby="flight-title">
-    <div class="jb-case-copy">
-        <h2 id="flight-title">Ball flight</h2>
-        <p>Much of the work was a repeated visual test: take a shot, look at how it moved, change the parameters, and try again.</p>
-        <p>Adding different launch heights and ball trails made the impact on trajectory much clearer. I could see what each change was doing, and that helped the ball feel natural.</p>
-        <p>This is the project’s C++ calculation for airflow, drag, lift, and spin decay.</p>
-    </div>
-    <div class="jb-case-visual">
-        <?php jb_source_viewer(['golf-flight', 'golf-spin'], 'Ball flight', false, false); ?>
-    </div>
-</section>
-
-<section class="jb-case-chapter" id="rolling" aria-labelledby="rolling-title">
-    <div class="jb-case-copy">
-        <h2 id="rolling-title">Stopping the roll</h2>
-        <p>The ball rolling forever was one of the early problems. I kept testing and adjusting the physics until the motion felt right.</p>
-        <p>The rolling-resistance function works against horizontal velocity. It limits that force to what is needed to stop in the current frame, rather than pushing the ball back in the opposite direction.</p>
-    </div>
-    <div class="jb-case-visual">
-        <?php jb_source_viewer(['golf-rolling'], 'Rolling resistance', false, false); ?>
-    </div>
-</section>
-
-<section class="jb-case-chapter" id="input" aria-labelledby="input-title">
-    <div class="jb-case-copy">
-        <h2 id="input-title">Reading the swing</h2>
-        <p>The controller’s motion also needs to become something the game can use. This function converts the iPhone sample into Unreal coordinates and compares it with the calibrated orientation.</p>
-        <p>It then measures the rotation rate along the swing axis and keeps track of whether the swing button is held.</p>
-    </div>
-    <div class="jb-case-visual">
-        <?php jb_source_viewer(['golf-phone'], 'Phone swing input', false, false); ?>
-    </div>
-</section>
-
 
 <?php require __DIR__ . '/../../includes/project-footer.php'; ?>
